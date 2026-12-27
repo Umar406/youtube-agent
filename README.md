@@ -106,4 +106,4 @@ writes the line without it.
 
 ## Licence
 
-MIT. Use it, change it, ship it.
+MIT. Licensed by [Meta Sync Technologies] Umar406
